@@ -1,24 +1,14 @@
-let cislo = prompt("Zadejte číslo:");
-let cislice = prompt("Zadejte číslo:");
-let znak = prompt("Zadejte znak (+, -, *, /):");
+let jmeno = prompt("Zadejte své jméno:");
+let prijmeni = prompt("Zadejte své příjmení:");
+let vek = prompt("Zadejte svůj věk:");
 
-let vysledek;
-max = 50;
-min = 1;
+document.getElementById("jmeno").innerText = jmeno;
+document.getElementById("prijmeni").innerText = prijmeni;
+document.getElementById("vek").innerText = vek;
 
-if (znak == "+" && (cislo <= max && cislice <= max && cislo >= min && cislice >= min)) {
-    vysledek = Number(cislo) + Number(cislice);
-}
-else if (znak == "-" && (cislo <= max && cislice <= max && cislo >= min && cislice >= min)) {
-    vysledek = cislo - cislice;
-}
-else if (znak == "*" && (cislo <= max && cislice <= max && cislo >= min && cislice >= min)) {
-    vysledek = cislo * cislice;
-}
-else if (znak == "/" && (cislo <= max && cislice <= max && cislo >= min && cislice >= min)) {
-    vysledek = cislo / cislice;
+if (vek < 18) {
+    alert("Jste nezletilý.");
 }
 else {
-    alert("Zadané číslo je mimo rozsah 1-50 nebo znak není platný.");
+    alert("Jste zletilý.");
 }
-alert("Výsledek: " + vysledek);
